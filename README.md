@@ -1,4 +1,5 @@
-[README.md](https://github.com/user-attachments/files/31471897/README.md)# Hi, I'm Ali Yahfoufi 👋
+
+# Hi, I'm Ali Yahfoufi 👋
 
 **Software Developer @ AIC DWC LLC | Laravel · Vue.js · AI Automation | Logistics SaaS & B2B Commerce**
 
